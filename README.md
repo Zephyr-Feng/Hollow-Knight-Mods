@@ -2,7 +2,9 @@
 
 适用于 Windows 版《空洞骑士》**1.5.12620**、Modding API **1.5.12620.0-78**、HKMultiplayer **0.47.0**。整合包包含适配后的联机 Mod、8 套联机皮肤、9 套本地主题、长椅传送、寻神者增强和敌人血条。房主和队友都安装同一版整合包。
 
-**[下载可安装的 Mod 整合包（ZIP）](https://github.com/Zephyr-Feng/hollow-knight-12620-modpack/releases/download/v1.0.0/HollowKnight-Modpack-Windows-1.5.12620.zip)** · [查看发布说明](https://github.com/Zephyr-Feng/hollow-knight-12620-modpack/releases/tag/v1.0.0)
+**[下载可安装的 Mod 整合包（ZIP）](https://github.com/Zephyr-Feng/Hollow-Knight-Mods/releases/download/v1.0.1/HollowKnight-Modpack-Windows-1.5.12620.zip)** · [查看发布说明](https://github.com/Zephyr-Feng/Hollow-Knight-Mods/releases/tag/v1.0.1)
+
+v1.0.1 修复了单人模式切换皮肤后角色仍显示上次联机外观的问题。从 v1.0.0 升级时，退出游戏后只需用新包里的 Mods/HKMultiplayer/HKMultiplayer.dll 替换同路径文件。
 
 ## 安装
 
@@ -32,7 +34,7 @@
 ## 玩法 Mod 怎么用
 
 - **Benchwarp 长椅传送**：暂停 → 选择区域和长椅 → 点「传送」。目标选择也会更改自己的长椅重生点。默认仅能选择已访问的长椅，可在 Benchwarp 设置里开启「解锁所有长椅」。联机时每位想使用该菜单的玩家都要安装；需要会合也可以使用「多人游戏 → 伙伴 → 前往伙伴」。房主已反馈传送可用，访客跨场景传送尚未单独验证。
-- **GodSeekerPlus 寻神者+**：在「选项 → 模组」里按需启用功能。「无限挑战」让诸神堂雕像战失败后立即重打，可用梦之门退出；「分段五门」在风暴之地入口左侧提供分段挑战。具体位置和各项开关见[作者中文指南](https://github.com/Clazex/HollowKnight.GodSeekerPlus/blob/master/README.zh.md)。
+- **GodSeekerPlus 寻神者+**：在「选项 → 模组」里按需启用功能。「无限挑战」让诸神堂雕像战失败后立即重打，想回诸神堂时先按住方向上，再按梦之钉触发梦之门传送；「分段五门」在风暴之地入口左侧提供分段挑战。具体位置和各项开关见[作者中文指南](https://github.com/Clazex/HollowKnight.GodSeekerPlus/blob/master/README.zh.md)。
 - **Enemy HP Bar**：打中敌人后显示血条，在该 Mod 设置里选样式。五套血条在 `Mods/Enemy HP Bar/CustomHPBar/`，玩家自己的血量面具由皮肤 HUD 控制。
 - **AdditionalMaps**：从游戏地图查看新增的神居、白色宫殿地图。**Hall of Gods Extras、ToggleableBindings** 扩展诸神堂和束缚挑战。**QoL** 集中管理快速文本、跳过部分过场等便利选项。
 - **可选场景贴图**：如需额外本地效果，把 `Optional/Mods/CustomImage` 复制到游戏 Mods 目录。默认素材为怪异绅士。换血污素材前，先移出 CustomImage.dll 同级的默认 PNG，再把子目录「可选素材/血污·末湮死渊」中的 PNG 复制到 DLL 同级，重启游戏。

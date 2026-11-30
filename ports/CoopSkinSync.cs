@@ -27,13 +27,13 @@ public sealed class CoopSkinFollower : MonoBehaviour
     private GameObject canvas;
     private tk2dSprite health;
     private SpriteRenderer orb;
-    private bool hasJoined;
+    private bool inSession;
     private string hudChoice;
     private Sprite localOrb;
 
     private void LateUpdate()
     {
-        if (hasJoined && HeroController.instance != null) CheckDisplay(hudChoice);
+        if (inSession && session.GetValue(null, null) != null && HeroController.instance != null) CheckDisplay(hudChoice);
     }
 
     private void CheckDisplay(string onlineName)
@@ -89,7 +89,7 @@ public sealed class CoopSkinFollower : MonoBehaviour
         var online = session.GetValue(null, null) != null;
         var name = online ? (string)choice.GetValue(null, null) : null;
         Sync(online, name);
-        hasJoined |= online;
+        inSession = online;
         hudChoice = name;
     }
 

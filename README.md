@@ -2,9 +2,9 @@
 
 适用于 Windows 版《空洞骑士》**1.5.12620**、Modding API **1.5.12620.0-78**、HKMultiplayer **0.47.0**。整合包包含适配后的联机 Mod、8 套联机皮肤、9 套本地主题、长椅传送、寻神者增强和敌人血条。房主和队友都安装同一版整合包。
 
-**[下载可安装的 Mod 整合包（ZIP）](https://github.com/Zephyr-Feng/Hollow-Knight-Mods/releases/download/v1.0.1/HollowKnight-Modpack-Windows-1.5.12620.zip)** · [查看发布说明](https://github.com/Zephyr-Feng/Hollow-Knight-Mods/releases/tag/v1.0.1)
+**[下载可安装的 Mod 整合包（ZIP）](https://github.com/Zephyr-Feng/Hollow-Knight-Mods/releases/download/v1.0.2/HollowKnight-Modpack-Windows-1.5.12620.zip)** · [查看发布说明](https://github.com/Zephyr-Feng/Hollow-Knight-Mods/releases/tag/v1.0.2)
 
-v1.0.1 修复了单人模式切换皮肤后角色仍显示上次联机外观的问题。从 v1.0.0 升级时，退出游戏后只需用新包里的 Mods/HKMultiplayer/HKMultiplayer.dll 替换同路径文件。
+v1.0.2 修复了单人换肤时血量、灵魂和法术特效残留上次联机外观的问题。从 v1.0.0 或 v1.0.1 升级时，退出游戏，用新包内的 `Mods/HKMultiplayer/HKMultiplayer.dll` 和 `Mods/CoopSkinSync/CoopSkinSync.dll` 替换游戏中的同路径文件。
 
 ## 安装
 
